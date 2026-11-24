@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Reliable Desktop vs Mobile Navbar Visibility */
+.desktop-nav-only {
+  display: none;
+}
+.mobile-nav-only {
+  display: flex;
+}
+
+@media (min-width: 768px) {
+  .desktop-nav-only {
+    display: flex !important;
+  }
+  .mobile-nav-only {
+    display: none !important;
+  }
+}
